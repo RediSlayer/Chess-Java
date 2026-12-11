@@ -113,7 +113,7 @@ Chess-Java-main/
 
 * \[ \] UCI protocol integration with Stockfish for AI opponent & move analysis
 
-* \[\] Multiplayer mode
+* \[ \] Multiplayer mode
 
 ## License
 
