@@ -6,7 +6,7 @@ A complete, zero-dependency Chess application built in pure Java. It features a 
 
 | Initial Board Setup | Active Gameplay & Selection | 
 | ----- | ----- | 
-|  |  | 
+|  ![Initial Board](docs/board_start.png) | ![Gameplay](docs/gameplay.png)  | 
 
 ## Key Features
 
